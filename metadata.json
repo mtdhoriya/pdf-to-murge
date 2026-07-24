@@ -1,0 +1,6 @@
+{
+  "name": "PDF Merge Tool",
+  "description": "Free online PDF Merge Tool to combine multiple PDF files into one. Fast, secure, 100% browser-based with no server upload.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
